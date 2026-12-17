@@ -6,6 +6,8 @@
 
 文件夹：`rdr2/`
 
+Nexus 页面：[Periodic 5-Second Stutter Fix](https://www.nexusmods.com/reddeadredemption2/mods/12327)
+
 ### 问题：每 5 秒周期卡顿
 
 每隔 4~5 秒顿挫一次，断网后立刻消失。

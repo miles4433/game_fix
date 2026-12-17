@@ -8,6 +8,8 @@ A collection of small single-player game fixes, organized by game.
 
 Folder: `rdr2/`
 
+Nexus page: [Periodic 5-Second Stutter Fix](https://www.nexusmods.com/reddeadredemption2/mods/12327)
+
 ### Problem: periodic stutter every 5 seconds
 
 The game stutters once every 4-5 seconds. It goes away as soon as the network is disconnected.

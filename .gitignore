@@ -5,6 +5,9 @@ tmp/
 /build/
 /.xmake/
 
+# 本地登录态导出，不要进仓库
+ck.json
+
 # 各游戏的安装目录软链，不进仓库
 game_path
 
