@@ -29,6 +29,11 @@
 
 ## 编译依赖
 
-需要 MSVC 和 Windows SDK（xmake 自动找本机已装的版本）、go、xmake。
+| 依赖 | 说明 |
+|---|---|
+| MSVC | C++ 编译器，xmake 自动找本机已装版本 |
+| Windows SDK | Windows 头文件和库，xmake 自动找本机已装版本 |
+| go | 跑构建入口，最低版本见 `go.work` |
+| xmake | 构建系统，统一条件在根 `xmake.lua` |
 
 在仓库根目录执行 `go run ./go/build rdr2` 编译，并通过 `rdr2/game_path` 软链自动部署。
