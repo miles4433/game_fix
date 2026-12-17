@@ -1,0 +1,6 @@
+target("fix_lag_every_5s_net_offline")
+    set_kind("shared")
+    set_filename("fix_lag_every_5s_net_offline.asi")
+    set_runtimes("MT")
+    add_files("main.cpp")
+    add_ldflags("/OPT:REF", "/OPT:ICF", {force = true})

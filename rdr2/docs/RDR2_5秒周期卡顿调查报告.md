@@ -78,8 +78,8 @@
   - 如果加载插件时系统网络库已在内存中则原地生效；若尚未加载则仅启动一次性初始化线程，完成后立刻退出，避免退出游戏时进程残留。
 
 ### 2. 文件位置
-- **生效插件**：游戏根目录下的 `WinInetOfflineFix.asi`
-- **源码与编译脚本**：`lag\offline_fix\main.cpp`、`lag\offline_fix\build.ps1`
+- **生效插件**：游戏根目录下的 `fix_lag_every_5s_net_offline.asi`
+- **源码**：`rdr2/fix_lag_every_5s_net_offline/main.cpp`，编译在仓库根目录执行 `go run ./go/build rdr2`
 
 ### 3. 验证结果
 - **独立接口测速对比**：
@@ -88,4 +88,4 @@
 - **实机游戏验证**：重启游戏进入单机游玩后，**每 5 秒一次的周期性卡顿彻底消失**，且原有键盘流畅度不受影响。
 
 ### 4. 回退方式
-- 以后若需要进入线上模式或同步云存档，只需将游戏根目录下的 `WinInetOfflineFix.asi` 删除或修改后缀名即可立刻恢复原状。
+- 以后若需要进入线上模式或同步云存档，只需将游戏根目录下的 `fix_lag_every_5s_net_offline.asi` 删除或修改后缀名即可立刻恢复原状。

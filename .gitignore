@@ -1,0 +1,15 @@
+# 临时工作目录
+tmp/
+
+# xmake 构建目录（只匹配仓库根，别误伤 go/build）
+/build/
+/.xmake/
+
+# 各游戏的安装目录软链，不进仓库
+game_path
+
+# 编译产物和中间文件
+*.obj
+*.lib
+*.exp
+*.asi
